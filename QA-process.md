@@ -4,7 +4,17 @@
 
 # Depenguin-builder
 
-(to be added)
+## Check out the repo, make a test branch with the PR
+```
+git clone --recurse-submodules https://github.com/depenguin-me/depenguin-builder.git testing-rc1
+cd testing-rc1
+git fetch origin pull/ID/head:testing-rc1
+git checkout testing-rc1
+cp ~/settings.cfg .
+cp ~/FreeBSD-13.1-RELEASE-amd64-dvd1.iso .
+chmod +x build.sh
+./build.sh -u 1
+```
 
 # Depenguin-install script
 
