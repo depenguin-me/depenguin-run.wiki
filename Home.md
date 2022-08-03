@@ -9,3 +9,10 @@ This is the documentation home for multiple repositories of this organisation.
 Create a viable solution for professional applications, to install an operating system, via short shell command.
 
 At this stage it means installing FreeBSD-13.1 via a dedicated server rescue system, using qemu installed from package sources, to load a mfsBSD installer with authentication ISO.
+
+## Contributing
+Contributions are welcome.
+
+### Shellscript Style Guides
+* https://google.github.io/styleguide/shellguide.html
+* https://docs.freebsd.org/en/articles/rc-scripting/
