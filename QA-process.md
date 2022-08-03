@@ -12,6 +12,7 @@ git fetch origin pull/ID/head:testing-rc1
 git checkout testing-rc1
 cp ~/settings.cfg .
 cp ~/FreeBSD-13.1-RELEASE-amd64-dvd1.iso .
+nano build.sh   # edit to MYRELEASE="13.1-RELEASE-rc1"
 chmod +x build.sh
 ./build.sh -u 1
 ```
