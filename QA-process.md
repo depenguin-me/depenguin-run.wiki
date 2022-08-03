@@ -6,7 +6,7 @@
 
 ## Check out the repo, make a test branch with the PR
 ```
-git clone --recurse-submodules https://github.com/depenguin-me/depenguin-builder.git testing-rc1
+git clone --recurse-submodules git@github.com:depenguin-me/depenguin-builder.git testing-rc1
 cd testing-rc1
 git fetch origin pull/ID/head:testing-rc1
 git checkout testing-rc1
