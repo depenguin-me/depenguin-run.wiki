@@ -19,9 +19,9 @@ chmod +x build.sh
 
 ### Test process
 1. make a default build, confirm expected defaults not broken
-2. confirm installation with this build
+2. confirm freebsd installation with this build
 3. build with the introduced changes active (enable flags / options introduced)
-4. confirm installation with the changes
+4. confirm freebsd installation with the changes
 
 # Depenguin-install script
 
@@ -36,7 +36,7 @@ cp depenguinme.sh /path/to/www/test.sh
 
 ### Test process
 1. on test hardware, run the qa script to download and run test.sh with expected defaults
-2. confirm installation with defaults
+2. confirm freebsd installation with defaults
 3. on test hardware, run the qa script to download and run test.sh with introduced changes active (enable flags / options introduced)
-4. confirm installation with the changes
-5. after changes go live, test again, by visiting [https://depenguin.me](https://depenguin.me) and complete default installation as new user would
+4. confirm freebsd installation with the changes
+5. after changes go live, test again, by visiting [https://depenguin.me](https://depenguin.me) and complete freebsd installation as new user would
