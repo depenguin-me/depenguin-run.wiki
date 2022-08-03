@@ -13,3 +13,6 @@ cp depenguinme.sh /path/to/www/test.sh
 
 # Run qa script to test install
 Separately, on test hardware, run the qa script to download and run test.sh, which will perform an installation with the parameters specified in qa.sh
+
+# Test the live scripts after updating
+Just because the tests worked, and the production script updated, doesn't mean the QA process is over. Test again, just like a user would on visiting [https://depenguin.me](https://depenguin.me), and follow the documented process and confirm it works as a public user would see it.
