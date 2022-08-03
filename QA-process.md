@@ -17,6 +17,12 @@ chmod +x build.sh
 ./build.sh -u 1
 ```
 
+### Test process
+1. make a default build, confirm expected defaults not broken
+2. confirm installation with this build
+3. build with the introduced changes active (enable flags / options introduced)
+4. confirm installation with the changes
+
 # Depenguin-install script
 
 ## Check out this repo, make a test branch with the PR
@@ -28,8 +34,9 @@ git checkout testing001
 cp depenguinme.sh /path/to/www/test.sh
 ```
 
-## Run qa script to test install
-Separately, on test hardware, run the qa script to download and run test.sh, which will perform an installation with the parameters specified in qa.sh
-
-## Test the live scripts after updating
-Just because the tests worked, and the production script updated, doesn't mean the QA process is over. Test again, by visiting [https://depenguin.me](https://depenguin.me), and follow the documented process to confirm it works as a public user would see it.
+### Test process
+1. on test hardware, run the qa script to download and run test.sh with expected defaults
+2. confirm installation with defaults
+3. on test hardware, run the qa script to download and run test.sh with introduced changes active (enable flags / options introduced)
+4. confirm installation with the changes
+5. after changes go live, test again, by visiting [https://depenguin.me](https://depenguin.me) and complete default installation as new user would
