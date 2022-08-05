@@ -13,6 +13,39 @@ At this stage it means installing FreeBSD-13.1 via a dedicated server rescue sys
 ## Contributing
 Contributions are welcome.
 
+### Depenguin.me style guide
+
+#### Inline quoting
+This is an `inline quote`.
+
+Source:
+
+    This is an `inline quote`.
+
+#### Regular blockquoting
+This is regular text.
+
+    This is quoted text with 4 spaces
+    This is quoted text with 4 spaces on another line
+    This is quoted text with 4 spaces on another
+
+Source:
+
+    This is regular text.
+
+        This is quoted text with 4 spaces
+        This is quoted text with 4 spaces on another line
+        This is quoted text with 4 spaces on another
+
+#### Shell script execution
+Shell scripts
+* without arguments/flags should run default parameters, or output help text.
+* with incorrect arguments/flags should output help text
+
+SSH authentication, ports, keys
+* should be configured in `~/.ssh/config` for a host, not the script
+* a script should refer to an SSH host or path only
+
 ### Shellscript Style Guides
 * https://google.github.io/styleguide/shellguide.html
 * https://docs.freebsd.org/en/articles/rc-scripting/
