@@ -27,7 +27,9 @@ Adjust files in ```customfiles/*```
 
 # Build ISO
 
-When ready run the build script. **On first run it will download the FreeBSD-DVD install disk at 4GB!**
+When ready run the build script.
+
+> On first run it will download the FreeBSD-DVD install disk at 4GB!
 
 To build the basic setup without upload:
 ```
