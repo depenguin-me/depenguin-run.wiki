@@ -10,18 +10,17 @@ git clone --recurse-submodules git@github.com:depenguin-me/depenguin-builder.git
 cd testing-rc1
 git fetch origin pull/ID/head:testing-rc1
 git checkout testing-rc1
-cp ~/settings.cfg .
+cp ~/settings.sh .
 cp ~/FreeBSD-13.1-RELEASE-amd64-dvd1.iso .
 nano build.sh   # edit to MYRELEASE="13.1-RELEASE-rc1"
-chmod +x build.sh
-./build.sh -u 1
+./build.sh
 ```
 
 ### Test process
-1. make a default build, confirm expected defaults not broken
-2. confirm freebsd installation with this build
+1. make a default build, confirm defaults work as expected
+2. confirm a freebsd installation with this build
 3. build with the introduced changes active (enable flags / options introduced)
-4. confirm freebsd installation with the changes
+4. confirm a freebsd installation with the changes
 
 # Depenguin-install script
 
@@ -35,8 +34,8 @@ cp depenguinme.sh /path/to/www/test.sh
 ```
 
 ### Test process
-1. on test hardware, run the qa script to download and run test.sh with expected defaults
-2. confirm freebsd installation with defaults
-3. on test hardware, run the qa script to download and run test.sh with introduced changes active (enable flags / options introduced)
+1. on test hardware, adjust and run the qa.sh script to download and run.sh, and execute with expected defaults
+2. confirm a freebsd installation with defaults
+3. on test hardware, run the qa.sh script to download and run test.sh with introduced changes active (enable flags / options introduced)
 4. confirm freebsd installation with the changes
-5. after changes go live, test again, by visiting [https://depenguin.me](https://depenguin.me) and complete freebsd installation as new user would
+5. after changes go live, test again, by visiting [https://depenguin.me](https://depenguin.me) and complete a freebsd installation as new user would
