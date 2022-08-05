@@ -13,16 +13,16 @@ At this stage it means installing FreeBSD-13.1 via a dedicated server rescue sys
 ## Contributing
 Contributions are welcome.
 
-### Depenguin.me style guide
+## Depenguin.me style guide
 
-#### Inline quoting
+### Inline quoting
 This is an `inline quote`.
 
 Source:
 
     This is an `inline quote`.
 
-#### Regular blockquoting
+### Regular blockquoting
 This is regular text.
 
     This is quoted text with 4 spaces
@@ -37,7 +37,7 @@ Source:
         This is quoted text with 4 spaces on another line
         This is quoted text with 4 spaces on another
 
-#### Shell script execution
+### Shell script execution
 Shell scripts
 * without arguments/flags should run default parameters, or output help text.
 * with incorrect arguments/flags should output help text
