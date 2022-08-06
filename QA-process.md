@@ -21,6 +21,7 @@ nano build.sh   # edit to MYRELEASE="13.1-RELEASE-rc1"
 2. confirm a freebsd installation with this build
 3. build with the introduced changes active (enable flags / options introduced)
 4. confirm a freebsd installation with the changes
+5. Update github wiki docs if documentation has changed
 
 # Depenguin-install script
 
@@ -39,3 +40,4 @@ cp depenguinme.sh /path/to/www/test.sh
 3. on test hardware, run the qa.sh script to download and run test.sh with introduced changes active (enable flags / options introduced)
 4. confirm freebsd installation with the changes
 5. after changes go live, test again, by visiting [https://depenguin.me](https://depenguin.me) and complete a freebsd installation as new user would
+6. Update github wiki docs if documentation has changed
