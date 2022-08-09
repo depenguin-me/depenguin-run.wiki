@@ -8,5 +8,9 @@ Funding will be allocated towards:
 * Marketing (website, social media responses)
 * Testing (build tests, run tests, try all flags and parameters, explore test automation, server rentals)
 
+## Hosting Providers
+
+Sponsorship is a great way to get your platform included for development and testing. 
+
 
 
