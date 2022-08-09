@@ -37,6 +37,9 @@ Source:
         This is quoted text with 4 spaces on another line
         This is quoted text with 4 spaces on another
 
+### File Format Quirks
+* YAML files don't have a newline at the end
+
 ### Shell script execution
 Shell scripts
 * without arguments/flags should run default parameters, or output help text.
