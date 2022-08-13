@@ -1,8 +1,17 @@
-# Prerequisites
+# Provider Testing
+When testing out a new provider, please make use of the steps outlined at 
+* https://depenguin.me/
+* https://depenguin.me/bsdinstall.html
+
+then:
+* log issues for problems
+* or submit a PR for inclusions to [SUPPORTED-SERVERS.md](https://github.com/depenguin-me/mfsbsd-13.1-script/blob/main/SUPPORTED-SERVERS.md)
+
+# Prerequisites for Pull Requests
 * your ssh pubkey is added to your git settings
 * _ID_ below is the pull request number
 
-# Depenguin-builder
+# Depenguin-builder Pull Requests
 
 ## Check out the repo, make a test branch with the PR
 ```
@@ -23,7 +32,8 @@ nano build.sh   # edit to MYRELEASE="13.1-RELEASE-rc1"
 4. confirm a freebsd installation with the changes
 5. update github wiki docs if documentation has changed
 
-# Depenguin-install script
+# Depenguin-install Script Pull Requests
+mfsbsd script
 
 ## Check out this repo, make a test branch with the PR
 ```
