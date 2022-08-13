@@ -7,7 +7,7 @@ then:
 * log issues for problems
 * or submit a PR for inclusions to [SUPPORTED-SERVERS.md](https://github.com/depenguin-me/mfsbsd-13.1-script/blob/main/SUPPORTED-SERVERS.md)
 
-# Prerequisites for Pull Requests
+# Prerequisites for testing Pull Requests
 * your ssh pubkey is added to your git settings
 * _ID_ below is the pull request number
 
