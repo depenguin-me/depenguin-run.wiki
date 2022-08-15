@@ -27,10 +27,11 @@ nano build.sh   # edit to MYRELEASE="13.1-RELEASE-rc1"
 
 ### Test process
 1. make a default build, confirm defaults work as expected
-2. confirm a freebsd installation with this build
-3. build with the introduced changes active (enable flags / options introduced)
-4. confirm a freebsd installation with the changes
-5. update github wiki docs if documentation has changed
+2. confirm a local run of run.sh with flag for rc1 iso (no install), connect to host, sudo to root etc
+3. confirm a freebsd installation with this build on live server
+4. build with the introduced changes active (enable flags / options introduced)
+5. confirm a freebsd installation with the changes
+6. update github wiki docs if documentation has changed
 
 # Depenguin-install Script Pull Requests
 mfsbsd script
