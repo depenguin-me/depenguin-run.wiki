@@ -20,7 +20,7 @@ cd testing-rc1
 git fetch origin pull/ID/head:testing-rc1
 git checkout testing-rc1
 cp ~/settings.sh .
-cp ~/FreeBSD-13.1-RELEASE-amd64-dvd1.iso .
+cp ~/FreeBSD-13.1-RELEASE-amd64-disc1.iso .
 nano build.sh   # edit to MYRELEASE="13.1-RELEASE-rc1"
 ./build.sh
 ```
