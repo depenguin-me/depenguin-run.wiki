@@ -42,7 +42,7 @@ Source:
         This is quoted text with 4 spaces on another
 
 ### File Format Quirks
-* YAML files don't have a newline at the end
+* New lines at end of file: https://thoughtbot.com/blog/no-newline-at-end-of-file
 
 ### Shell script execution
 Shell scripts
