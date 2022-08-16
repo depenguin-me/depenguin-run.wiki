@@ -24,9 +24,9 @@ Cloudflare:
 
 # ipv6 only
 For ipv6-only environments like some new Hetzner dedicated hosts, it might be feasible to generate an ipv4 addresses in the private ranges and use this:
-* 10.0.0.0/8 – 10.255.255.255 (24-bit block)
-* 172.16.0.0/12 – 172.31.255.255 (20-bit block)
-* 192.168.0.0/16 – 192.168.255.255 (16-bit block)
+* 10.0.0.0/8
+* 172.16.0.0/12
+* 192.168.0.0/16
 
 Make sure to enable ipv4 DNS servers such as:
 
