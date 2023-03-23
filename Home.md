@@ -4,6 +4,7 @@ This is the documentation home for multiple repositories of this organisation.
 
 * [depenguin.me install script](https://github.com/depenguin-me/mfsbsd-13.1-script)
 * [custom mfsBSD ISO to install FreeBSD-13.1](https://github.com/depenguin-me/depenguin-builder)
+* [ansible playbook to install from rescue system](https://github.com/depenguin-me/depenguinme-ansible)
 
 ## Suggested Goals
 Create a viable solution for professional applications, to install an operating system, via short shell command.
