@@ -2,7 +2,7 @@ Welcome to the wiki page for the depenguin.me install script!
 
 This is the documentation home for multiple repositories of this organisation.
 
-* [depenguin.me install script](https://github.com/depenguin-me/depenguin-run)
+* [depenguin.me run script](https://github.com/depenguin-me/depenguin-run)
 * [custom mfsBSD ISO to install FreeBSD-13.2](https://github.com/depenguin-me/depenguin-builder)
 * [ansible playbook to install from rescue system](https://github.com/depenguin-me/depenguinme-ansible)
 
