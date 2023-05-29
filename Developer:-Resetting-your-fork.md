@@ -10,7 +10,7 @@ git push origin main --force
 
 Or
 ```
-git remote add upstream https://github.com/depenguin-me/mfsbsd-13.1-script
+git remote add upstream https://github.com/depenguin-me/mfsbsd-script
 git fetch upstream
 git checkout main
 git reset --hard upstream/main
