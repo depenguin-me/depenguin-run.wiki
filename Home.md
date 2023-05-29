@@ -2,7 +2,7 @@ Welcome to the wiki page for the depenguin.me install script!
 
 This is the documentation home for multiple repositories of this organisation.
 
-* [depenguin.me install script](https://github.com/depenguin-me/mfsbsd-script)
+* [depenguin.me install script](https://github.com/depenguin-me/depenguin-run)
 * [custom mfsBSD ISO to install FreeBSD-13.2](https://github.com/depenguin-me/depenguin-builder)
 * [ansible playbook to install from rescue system](https://github.com/depenguin-me/depenguinme-ansible)
 
@@ -14,7 +14,7 @@ At this stage it means installing FreeBSD-13.2 via a dedicated server rescue sys
 ## Contributing
 Contributions are welcome.
 
-If you want to make changes to the depenguin.me script, to allow wider support over more server platforms, please open a pull request for the [mfsbsd script repo](https://github.com/depenguin-me/mfsbsd-script/).
+If you want to make changes to the depenguin.me script, to allow wider support over more server platforms, please open a pull request for the [mfsbsd script repo](https://github.com/depenguin-me/depenguin-run/).
 
 If you want to provide more options to a user once the script has run, and user logged in via ssh on port 1022, then please open a pull request for the [depenguin-builder repo](https://github.com/depenguin-me/depenguin-builder).
 
