@@ -39,7 +39,7 @@ mfsbsd script
 
 ## Check out this repo, make a test branch with the PR
 ```
-git clone git@github.com:depenguin-me/mfsbsd-13.1-script.git testing001
+git clone git@github.com:depenguin-me/mfsbsd-script.git testing001
 cd testing001
 git fetch origin pull/ID/head:testing001
 git checkout testing001
