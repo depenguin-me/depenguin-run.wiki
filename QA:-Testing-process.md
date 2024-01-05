@@ -28,7 +28,7 @@ CFG_SSH_REMOTEPATH=""
 
 If earlier runs, save time by copying an existing ISO
 ```
-cp ~/FreeBSD-13.2-RELEASE-amd64-disc1.iso .
+cp ~/FreeBSD-14.0-RELEASE-amd64-disc1.iso .
 ```
 
 edit to MYRELEASE="14.0-RELEASE-rc1"
