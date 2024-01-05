@@ -36,9 +36,9 @@ edit build.sh and set
 MYRELEASE="14.0-RELEASE-rc1"
 ```
 
-Finally test and upload the build with the following, use ```-u``` last until a bug is fixed
+Finally test and upload the build with the following
 ```
-./build.sh 14.0 -u
+./build.sh -u 14.0
 ```
 
 ### Test process
