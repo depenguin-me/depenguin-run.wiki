@@ -9,20 +9,36 @@ then:
 
 # Prerequisites for testing Pull Requests
 * your ssh pubkey is added to your git settings
-* _ID_ below is the pull request number
+* _{ID}_ is the pull request number
 
 # Depenguin-builder Pull Requests
 
 ## Check out the repo, make a test branch with the PR
 ```
-git clone --recurse-submodules git@github.com:depenguin-me/depenguin-builder.git testing-rc1
+git clone --recurse-submodules https://github.com/depenguin-me/depenguin-builder.git testing-rc1
 cd testing-rc1
-git fetch origin pull/ID/head:testing-rc1
+git fetch origin pull/{ID}/head:testing-rc1
 git checkout testing-rc1
-cp ~/settings.sh .
+```
+Create, or copy an earlier settings.sh file
+```
+CFG_SSH_REMOTEHOST="your.remote.host"
+CFG_SSH_REMOTEPATH=""
+```
+
+If earlier runs, save time by copying an existing ISO
+```
 cp ~/FreeBSD-13.2-RELEASE-amd64-disc1.iso .
-nano build.sh   # edit to MYRELEASE="13.2-RELEASE-rc1"
-./build.sh
+```
+
+edit to MYRELEASE="14.0-RELEASE-rc1"
+```
+nano build.sh
+```
+
+Finally test and upload the build with
+```
+./build.sh -u 14.0
 ```
 
 ### Test process
