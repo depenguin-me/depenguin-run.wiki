@@ -31,9 +31,9 @@ If earlier runs, save time by copying an existing ISO
 cp ~/FreeBSD-14.0-RELEASE-amd64-disc1.iso .
 ```
 
-edit ```MYRELEASE="14.0-RELEASE-rc1"``` with
+edit build.sh and set
 ```
-nano build.sh
+MYRELEASE="14.0-RELEASE-rc1"
 ```
 
 Finally test and upload the build with
