@@ -33,10 +33,10 @@ When ready run the build script.
 
 To build the basic setup without upload:
 ```
-./build.sh
+./build.sh 14.0
 ```
 
 To build the basic setup and upload to your remote destination:
 ```
-./build.sh -u
+./build.sh -u 14.0
 ```
