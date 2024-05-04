@@ -3,20 +3,27 @@ Welcome to the wiki page for the depenguin.me install script!
 This is the documentation home for multiple repositories of this organisation.
 
 * [depenguin.me run script](https://github.com/depenguin-me/depenguin-run)
-* [custom mfsBSD ISO to install FreeBSD-13.2](https://github.com/depenguin-me/depenguin-builder)
+* [custom mfsBSD ISO to install FreeBSD-14.0](https://github.com/depenguin-me/depenguin-builder)
 * [ansible playbook to install from rescue system](https://github.com/depenguin-me/depenguinme-ansible)
 
 ## Suggested Goals
 Create a viable solution for professional applications, to install an operating system, via short shell command.
 
-At this stage it means installing FreeBSD-13.2 via a dedicated server rescue system, using qemu installed from package sources, to load a mfsBSD installer with authentication ISO.
+At this stage it means installing FreeBSD-14.0 via a dedicated server rescue system, using qemu installed from package sources, to load a mfsBSD installer with authentication ISO.
 
 ## Contributing
 Contributions are welcome.
 
 If you want to make changes to the depenguin.me script, to allow wider support over more server platforms, please open a pull request for the [mfsbsd script repo](https://github.com/depenguin-me/depenguin-run/).
 
-If you want to provide more options to a user once the script has run, and user logged in via ssh on port 1022, then please open a pull request for the [depenguin-builder repo](https://github.com/depenguin-me/depenguin-builder).
+If you want to provide more options to a user once the script has run (and user logged into mfsbsd via ssh on port 1022) then please open a pull request for the [depenguin-builder repo](https://github.com/depenguin-me/depenguin-builder).
+
+## Pull Request Approval Process
+Updates to supported servers list need only a single maintainer to sign off. 
+
+Changes to [depenguin-builder repo](https://github.com/depenguin-me/depenguin-builder) or the [mfsbsd script repo](https://github.com/depenguin-me/depenguin-run/) need to be tested as per the QA process on the project wiki, and sign off is required from a minimum of two maintainers. 
+
+Changes to [depenguin-ansible](https://github.com/depenguin-me/depenguinme-ansible) need to be tested and signed off by at least one maintainer.
 
 ## Depenguin.me style guide
 
