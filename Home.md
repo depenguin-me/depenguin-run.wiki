@@ -9,7 +9,7 @@ This is the documentation home for multiple repositories of this organisation.
 ## Suggested Goals
 Create a viable solution for professional applications, to install an operating system, via short shell command.
 
-At this stage it means installing FreeBSD-14.0 via a dedicated server rescue system, using qemu installed from package sources, to load a mfsBSD installer with authentication ISO.
+At this stage it means installing FreeBSD-14.0 via a dedicated server rescue system, by using qemu to load a custom mfsBSD installer.
 
 ## Contributing
 Contributions are welcome.
