@@ -14,7 +14,7 @@ At this stage it means installing FreeBSD-14.0 via a dedicated server rescue sys
 ## Contributing
 Contributions are welcome.
 
-If you want to make changes to the depenguin.me script, to allow wider support over more server platforms, please open a pull request for the [mfsbsd script repo](https://github.com/depenguin-me/depenguin-run/).
+If you want to make changes to the depenguin.me script, to improve support for more server platforms, please open a pull request for the [mfsbsd script repo](https://github.com/depenguin-me/depenguin-run/).
 
 If you want to provide more options to a user once the script has run (and user logged into mfsbsd via ssh on port 1022) then please open a pull request for the [depenguin-builder repo](https://github.com/depenguin-me/depenguin-builder).
 
