@@ -50,6 +50,11 @@ Finally test and upload the build with the following
 6. confirm a freebsd installation with the changes
 7. update github wiki docs if documentation has changed
 
+### Debugging process
+1. run individual commands and check output
+2. run shellcheck on scripts and installer scripts
+3. run firstboot scripts in isolated environment
+
 # Depenguin-install Script Pull Requests
 mfsbsd script
 
@@ -69,3 +74,8 @@ cp depenguinme.sh /path/to/www/test.sh
 4. confirm freebsd installation with the changes
 5. after changes go live, test again, by visiting [https://depenguin.me](https://depenguin.me) and complete a freebsd installation as new user would
 6. update github wiki docs if documentation has changed
+
+### Debugging process
+1. run individual commands and check output
+2. run shellcheck on script
+
