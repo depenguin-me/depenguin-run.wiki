@@ -14,14 +14,14 @@ At this stage it means installing FreeBSD-14.0 via a dedicated server rescue sys
 ## Contributing
 Contributions are welcome.
 
-If you want to make changes to the depenguin.me script, to improve support for more server platforms, please open a pull request for the [mfsbsd script repo](https://github.com/depenguin-me/depenguin-run/).
+If you want to make changes to the depenguin.me script, to improve support for more server platforms, please open a pull request for the [depenguin-run repo](https://github.com/depenguin-me/depenguin-run/).
 
 If you want to provide more options to a user once the script has run (and user logged into mfsbsd via ssh on port 1022) then please open a pull request for the [depenguin-builder repo](https://github.com/depenguin-me/depenguin-builder).
 
 ## Pull Request Approval Process
 Updates to supported servers list need only a single maintainer to sign off. 
 
-Changes to [depenguin-builder repo](https://github.com/depenguin-me/depenguin-builder) or the [mfsbsd script repo](https://github.com/depenguin-me/depenguin-run/) need to be tested as per the QA process on the project wiki, and sign off is required from a minimum of two maintainers. 
+Changes to [depenguin-builder repo](https://github.com/depenguin-me/depenguin-builder) or the [depenguin-run repo](https://github.com/depenguin-me/depenguin-run/) need to be tested as per the QA process on the project wiki, and sign off is required from a minimum of two maintainers. 
 
 Changes to [depenguin-ansible](https://github.com/depenguin-me/depenguinme-ansible) need to be tested and signed off by at least one maintainer.
 
