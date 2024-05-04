@@ -23,7 +23,7 @@ Updates to supported servers list need only a single maintainer to sign off.
 
 Changes to [depenguin-builder repo](https://github.com/depenguin-me/depenguin-builder) or the [depenguin-run repo](https://github.com/depenguin-me/depenguin-run/) need to be tested as per the QA process on the project wiki, and sign off is required from a minimum of two maintainers. 
 
-Changes to [depenguin-ansible](https://github.com/depenguin-me/depenguinme-ansible) need to be tested and signed off by at least one maintainer.
+Changes to [depenguinme-ansible](https://github.com/depenguin-me/depenguinme-ansible) need to be tested and signed off by at least one maintainer.
 
 ## Depenguin.me style guide
 
