@@ -68,9 +68,9 @@ cp depenguinme.sh /path/to/www/test.sh
 ```
 
 ### Test process
-1. on test hardware, adjust and run the qa.sh script to download and run.sh, and execute with expected defaults
+1. on test hardware, adjust and run the qa.sh script to download and execute with expected defaults
 2. confirm a freebsd installation with defaults
-3. on test hardware, run the qa.sh script to download and run test.sh with introduced changes active (enable flags / options introduced)
+3. on test hardware, download and run test.sh with introduced changes active (enable flags / options introduced)
 4. confirm freebsd installation with the changes
 5. after changes go live, test again, by visiting [https://depenguin.me](https://depenguin.me) and complete a freebsd installation as new user would
 6. update github wiki docs if documentation has changed
