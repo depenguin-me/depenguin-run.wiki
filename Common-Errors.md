@@ -62,7 +62,7 @@ A new image needs to be created and uploaded for testing to continue.
 
 ## Installation completed but host stays down after reboot
 
-It can take 2-3 minutes in some cases for the host to respond to ping. If it still doesn't come up after that, then the most useful diagnostic step is to get a remote console view of what's happening on the screen and make an issue on the this github.
+It can take 2-3 minutes in some cases for the host to respond to ping. If it still doesn't come up after that, then the most useful diagnostic step is to get a remote console view of what's on the screen and make an issue on this github.
 
 In cases where the network isn't working, there might be a driver issue or typo somewhere. Check the remote console output.
 
