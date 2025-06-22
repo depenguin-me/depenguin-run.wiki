@@ -28,17 +28,17 @@ CFG_SSH_REMOTEPATH=""
 
 If earlier runs, save time by copying an existing ISO
 ```
-cp ~/FreeBSD-14.0-RELEASE-amd64-disc1.iso .
+cp ~/FreeBSD-14.3-RELEASE-amd64-disc1.iso .
 ```
 
 edit build.sh and set
 ```
-MYRELEASE="14.0-RELEASE-rc1"
+MYRELEASE="14.3-RELEASE-rc1"
 ```
 
 Finally test and upload the build with the following
 ```
-./build.sh -u 14.0
+./build.sh -u 14.3
 ```
 
 ### Test process
