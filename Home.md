@@ -21,7 +21,7 @@ If you want to provide more options to a user once the script has run (and user 
 ## Pull Request Approval Process
 Updates to supported servers list need only a single maintainer to sign off. 
 
-Changes to [depenguin-builder repo](https://github.com/depenguin-me/depenguin-builder) or the [depenguin-run repo](https://github.com/depenguin-me/depenguin-run/) need to be tested as per QA process on the project wiki, and sign off is required from a minimum of two maintainers. Issues must be checked for relevance, along with other pull requests.
+Changes to [depenguin-builder repo](https://github.com/depenguin-me/depenguin-builder) or the [depenguin-run repo](https://github.com/depenguin-me/depenguin-run/) need to be tested as per QA process on the project wiki, and sign off is preferably required from a minimum of two maintainers. Issues must be checked for relevance, along with other pull requests.
 
 Testing of images must be done completely, that is, full install test with the QA release for the PR, then full install test once a production image is live. 
 
